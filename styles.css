@@ -1237,6 +1237,13 @@ textarea:focus-visible {
   line-height: 1.6;
 }
 
+.contact-point-hint {
+  font-size: 12px;
+  color: #7A8686;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
 .contact-link {
   color: var(--sage);
   text-decoration: underline;
