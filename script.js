@@ -106,6 +106,14 @@
     return header ? header.offsetHeight + 20 : 80;
   }
 
+  function scrollToTarget(target) {
+    var top = target.getBoundingClientRect().top + window.scrollY - getHeaderOffset();
+    window.scrollTo({
+      top: Math.max(top, 0),
+      behavior: 'smooth'
+    });
+  }
+
   document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
     anchor.addEventListener('click', function (e) {
       var targetId = this.getAttribute('href');
@@ -114,15 +122,22 @@
       if (!target) return;
 
       e.preventDefault();
-      var top = target.getBoundingClientRect().top + window.scrollY - getHeaderOffset();
-      window.scrollTo({
-        top: Math.max(top, 0),
-        behavior: 'smooth'
-      });
+      scrollToTarget(target);
 
       // Update hash without jumping
       if (history.pushState) {
         history.pushState(null, '', targetId);
+      }
+    });
+  });
+
+  // Pricing CTA -> preselect offer in the contact form
+  document.querySelectorAll('[data-offer]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var offer = btn.getAttribute('data-offer');
+      var need = getField('need');
+      if (need && offer) {
+        need.value = offer;
       }
     });
   });
@@ -233,6 +248,9 @@
       }
 
       var needLabels = {
+        'essentiel': 'Offre Essentiel (560 € — ~8 h)',
+        'complet': 'Offre Complet (1 260 € — ~18 h)',
+        'plus': 'Offre Plus (1 960 € — ~28 h)',
         'site-vitrine': 'Création d’un site vitrine',
         'refonte': 'Refonte d’un site existant',
         'devis': 'Demande de devis',
@@ -259,7 +277,7 @@
         'Envoyé depuis le site CréaSite Pro'
       ];
 
-      var mailto = 'mailto:contact@creasitepro.fr'
+      var mailto = 'mailto:creationsitesweb@outlook.fr'
         + '?subject=' + encodeURIComponent(subject)
         + '&body=' + encodeURIComponent(bodyLines.join('\n'));
 
