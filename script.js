@@ -250,7 +250,7 @@
       var needLabels = {
         'essentiel': 'Offre Essentiel (560 € — ~8 h)',
         'complet': 'Offre Complet (1 260 € — ~18 h)',
-        'plus': 'Offre Plus (1 960 € — ~28 h)',
+        'pro': 'Offre Pro (1 960 € — ~28 h)',
         'site-vitrine': 'Création d’un site vitrine',
         'refonte': 'Refonte d’un site existant',
         'devis': 'Demande de devis',

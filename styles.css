@@ -1903,3 +1903,186 @@ textarea:focus-visible {
   background: #7FA99B;
   flex-shrink: 0;
 }
+/* ===== Pricing refresh ===== */
+.section-pricing {
+  background: #F4F2ED;
+}
+
+.pricing-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.pricing-heading .section-lead {
+  max-width: 760px;
+}
+
+.pricing-rate-pill {
+  flex-shrink: 0;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 18px 22px;
+  background: #FFFFFF;
+  border: 1px solid #D7E5DF;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(30, 43, 43, 0.05);
+  min-width: 210px;
+}
+
+.pricing-rate-pill-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6A7A75;
+}
+
+.pricing-rate-pill-value {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30px;
+  line-height: 1.1;
+  color: var(--sage);
+}
+
+.pricing-grid {
+  align-items: stretch;
+}
+
+.pricing-card {
+  padding: 32px 30px 28px;
+  border-radius: 18px;
+  border-color: #DDD8CE;
+  box-shadow: none;
+}
+
+.pricing-card.featured {
+  border-color: #8FB5A5;
+  box-shadow: 0 14px 36px rgba(47, 111, 98, 0.1);
+}
+
+.pricing-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.pricing-tier {
+  margin-bottom: 0;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.pricing-price-inline {
+  margin: 0;
+}
+
+.pricing-price-inline .price-amount {
+  font-size: 40px;
+}
+
+.pricing-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6A7A75;
+  margin-bottom: 14px;
+}
+
+.pricing-tagline {
+  min-height: 48px;
+}
+
+.pricing-card-footer {
+  margin-top: auto;
+}
+
+.pricing-hours {
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.pricing-details {
+  margin-top: 28px;
+  background: #FCFAF7;
+  border: 1px solid #DDD8CE;
+  border-radius: 16px;
+  padding: 28px 30px;
+}
+
+.pricing-details-head {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #E6E1D9;
+}
+
+.pricing-details-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.pricing-details-sub {
+  font-size: 14px;
+  color: #6A7676;
+}
+
+.pricing-details-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 28px;
+}
+
+.pricing-details-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #526060;
+}
+
+.pricing-details-list strong {
+  color: #344242;
+}
+
+.detail-marker {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8FB5A5;
+  flex-shrink: 0;
+  margin-top: 0.55em;
+}
+
+@media (max-width: 980px) {
+  .pricing-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .pricing-details-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing-title-row {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .pricing-rate-pill {
+    width: 100%;
+  }
+  .pricing-details {
+    padding: 22px 20px;
+  }
+}
