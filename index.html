@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Création de sites web professionnels pour entreprises. Sites vitrines modernes, rapides et adaptés à vos objectifs pour attirer plus de clients.">
+  <title>CréaSite Pro — Sites web pour entreprises</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#accueil" aria-label="CréaSite Pro - Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="10" fill="currentColor" class="brand-mark-bg"/>
+            <path d="M9 11.5L16 7L23 11.5V20.5L16 25L9 20.5V11.5Z" stroke="#F7F4EF" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M16 16V25M16 16L23 11.5M16 16L9 11.5" stroke="#F7F4EF" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">CréaSite <span class="brand-accent">Pro</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#avantages" class="nav-link">Avantages</a>
+        <a href="#methode" class="nav-link">Méthode</a>
+        <a href="#avis" class="nav-link">Avis</a>
+        <a href="#contact" class="btn btn-primary btn-nav">Demander un devis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb hero-orb-a"></div>
+        <div class="hero-orb hero-orb-b"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Création de sites web pour entreprises
+          </p>
+          <h1 class="hero-title">
+            Un site web qui donne
+            <span class="text-highlight">envie de vous choisir.</span>
+          </h1>
+          <p class="hero-lead">
+            J'aide les entreprises à se démarquer en ligne avec des sites modernes,
+            rapides et pensés pour transformer vos visiteurs en clients.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Discuter de mon projet
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#services" class="btn btn-ghost">Voir les services</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-avatars" aria-hidden="true">
+              <span class="avatar" style="--av:#D8CFC0;">A</span>
+              <span class="avatar" style="--av:#C9DCD6;">M</span>
+              <span class="avatar" style="--av:#E6D3BF;">L</span>
+            </div>
+            <p class="trust-text">Des sites sur mesure, conçus pour inspirer confiance.</p>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="browser-mock">
+            <div class="browser-top">
+              <div class="browser-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-url">www.votre-entreprise.fr</div>
+            </div>
+            <div class="browser-body">
+              <div class="mock-nav">
+                <div class="mock-logo"></div>
+                <div class="mock-nav-links">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="mock-hero-block">
+                <div class="mock-kicker"></div>
+                <div class="mock-heading"></div>
+                <div class="mock-heading short"></div>
+                <div class="mock-line"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-btn-row">
+                  <div class="mock-btn primary"></div>
+                  <div class="mock-btn"></div>
+                </div>
+              </div>
+              <div class="mock-cards">
+                <div class="mock-card">
+                  <div class="mock-card-icon"></div>
+                  <div class="mock-card-line"></div>
+                  <div class="mock-card-line short"></div>
+                </div>
+                <div class="mock-card">
+                  <div class="mock-card-icon alt"></div>
+                  <div class="mock-card-line"></div>
+                  <div class="mock-card-line short"></div>
+                </div>
+                <div class="mock-card">
+                  <div class="mock-card-icon warm"></div>
+                  <div class="mock-card-line"></div>
+                  <div class="mock-card-line short"></div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-badge badge-growth">
+              <div class="badge-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 17l5-5 4 4 7-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 8h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="badge-title">Plus de visibilité</p>
+                <p class="badge-sub">Une présence claire</p>
+              </div>
+            </div>
+            <div class="floating-badge badge-mobile">
+              <div class="badge-icon warm">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="7" y="3" width="10" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 17h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <p class="badge-title">100% responsive</p>
+                <p class="badge-sub">Mobile &amp; desktop</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#services" aria-label="Descendre vers les services">
+        <span>Découvrir</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- Proof bar -->
+    <div class="proof-bar">
+      <div class="container proof-inner">
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Rapide &amp; performant</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3 20 7v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Fiable &amp; sécurisé</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+          <span>Sur mesure</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Accompagnement humain</span>
+        </div>
+      </div>
+    </div>    <!-- Services -->
+    <section class="section section-services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Ce que je propose</p>
+          <h2 class="section-title">Des services pensés pour <span class="text-soft">votre activité.</span></h2>
+          <p class="section-lead">Chaque entreprise est différente. Je conçois des sites qui reflètent votre identité et répondent à vos vrais objectifs.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8 20h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M7 9h5M7 12h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Site vitrine professionnel</h3>
+            <p class="service-desc">Un site clair et élégant pour présenter votre entreprise, vos services et donner confiance à vos futurs clients.</p>
+            <ul class="service-points">
+              <li>Design moderne et soigné</li>
+              <li>Structure claire et efficace</li>
+              <li>Adapté à votre image</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon icon-sand">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3v3m0 12v3M4.2 7.2l2.1 2.1m11.4 5.4 2.1 2.1M3 12h3m12 0h3M4.2 16.8l2.1-2.1m11.4-5.4 2.1-2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Refonte de site existant</h3>
+            <p class="service-desc">Votre site actuel ne vous ressemble plus ? Je le modernise pour lui donner un second souffle et de meilleurs résultats.</p>
+            <ul class="service-points">
+              <li>Nouvelle identité visuelle</li>
+              <li>Meilleure expérience utilisateur</li>
+              <li>Mise à jour du contenu</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon icon-clay">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7h11v8H9l-3 3v-3H4V7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M9 7V5h11v8h-2" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Formulaire &amp; prise de contact</h3>
+            <p class="service-desc">Facilitez la prise de contact avec des appels à l'action clairs et un parcours pensé pour générer des demandes.</p>
+            <ul class="service-points">
+              <li>Formulaire de devis/contact</li>
+              <li>Appels à l'action visibles</li>
+              <li>Parcours client fluide</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why / Value proposition -->
+    <section class="section section-why" id="avantages">
+      <div class="container why-layout">
+        <div class="why-visual">
+          <div class="why-card-mock">
+            <div class="why-mock-top">
+              <span class="pill">Votre entreprise, en ligne</span>
+            </div>
+            <div class="why-mock-content">
+              <div class="why-mock-panel large">
+                <div class="wm-label">Ce que vos clients voient</div>
+                <div class="wm-title">Un site qui inspire confiance</div>
+                <div class="wm-row">
+                  <div class="wm-metric">
+                    <span class="wm-metric-value">Clair</span>
+                    <span class="wm-metric-label">Message</span>
+                  </div>
+                  <div class="wm-metric">
+                    <span class="wm-metric-value">Pro</span>
+                    <span class="wm-metric-label">Image</span>
+                  </div>
+                  <div class="wm-metric">
+                    <span class="wm-metric-value">Rapide</span>
+                    <span class="wm-metric-label">Contact</span>
+                  </div>
+                </div>
+              </div>
+              <div class="why-mock-panel small">
+                <div class="wm-check-list">
+                  <div class="wm-check"><span class="wm-check-icon">&#10003;</span><span>Présentation claire de vos services</span></div>
+                  <div class="wm-check"><span class="wm-check-icon">&#10003;</span><span>Design adapté à votre métier</span></div>
+                  <div class="wm-check"><span class="wm-check-icon">&#10003;</span><span>Visible sur téléphone et ordinateur</span></div>
+                  <div class="wm-check"><span class="wm-check-icon">&#10003;</span><span>Facile à contacter</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="why-accent-note">
+            <p class="why-accent-quote">"Un bon site ne se contente pas d'être beau : il travaille pour vous."</p>
+          </div>
+        </div>
+
+        <div class="why-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Pourquoi un bon site web</p>
+          <h2 class="section-title">Votre vitrine en ligne, <span class="text-soft">votre meilleur atout.</span></h2>
+          <p class="section-lead">Aujourd'hui, vos clients vous cherchent en ligne avant de vous contacter. Un site professionnel fait la différence dès les premières secondes.</p>
+
+          <div class="benefits-list">
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="benefit-title">Inspirer confiance</h3>
+                <p class="benefit-desc">Une image professionnelle qui rassure vos prospects et valorise votre savoir-faire.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.7"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3 class="benefit-title">Être visible</h3>
+                <p class="benefit-desc">Un site clair et bien structuré pour que vos clients vous trouvent facilement.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="benefit-title">Générer des contacts</h3>
+                <p class="benefit-desc">Un parcours pensé pour inciter vos visiteurs à vous appeler ou à demander un devis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Process -->
+    <section class="section section-process" id="methode">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow center"><span class="eyebrow-line" aria-hidden="true"></span>Comment ça se passe</p>
+          <h2 class="section-title">Une méthode simple, <span class="text-soft">en 4 étapes.</span></h2>
+          <p class="section-lead">Un accompagnement clair du début à la fin, pour un site qui vous ressemble sans prise de tête.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h3 class="step-title">Échange</h3>
+            <p class="step-desc">On discute de votre activité, vos besoins et vos objectifs pour définir la bonne direction.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h3 class="step-title">Maquette</h3>
+            <p class="step-desc">Je conçois une structure et un design adaptés à votre image et à votre message.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h3 class="step-title">Création</h3>
+            <p class="step-desc">Je développe votre site avec soin : rapide, responsive et prêt à accueillir vos clients.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h3 class="step-title">Mise en ligne</h3>
+            <p class="step-desc">Votre site est publié et vous êtes accompagné pour la prise en main.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-testimonials" id="avis">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Ils m'ont fait confiance</p>
+          <h2 class="section-title">Des clients satisfaits, <span class="text-soft">des projets réussis.</span></h2>
+          <p class="section-lead">Quelques retours de professionnels accompagnés dans la création de leur site.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 étoiles sur 5">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+            </div>
+            <p class="testimonial-text">"Mon ancien site ne me ressemblait plus. Le nouveau est clair, moderne et mes clients le trouvent facilement. Je reçois enfin des demandes via le formulaire."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="--av:#DCE8E2;"><span>SL</span></div>
+              <div>
+                <p class="author-name">Sophie L.</p>
+                <p class="author-role">Gérante, cabinet de conseil</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 étoiles sur 5">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+            </div>
+            <p class="testimonial-text">"Très bonne écoute et un résultat professionnel. Le site présente parfaitement notre activité et fonctionne super bien sur mobile. Je recommande."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="--av:#EFE2CE;"><span>MD</span></div>
+              <div>
+                <p class="author-name">Marc D.</p>
+                <p class="author-role">Artisan, rénovation</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 étoiles sur 5">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+            </div>
+            <p class="testimonial-text">"Simple, efficace et rapide. J'avais besoin d'un site pour présenter mes prestations, et le résultat est exactement ce que je voulais. Merci !"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="--av:#E5E1DA;"><span>CB</span></div>
+              <div>
+                <p class="author-name">Claire B.</p>
+                <p class="author-role">Indépendante, services à domicile</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- CTA / Contact -->
+    <section class="section section-contact" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Parlons de votre projet</p>
+          <h2 class="section-title">Prêt à donner vie <span class="text-soft">à votre site ?</span></h2>
+          <p class="section-lead">Décrivez-moi votre activité et vos besoins. Je vous réponds rapidement avec une proposition adaptée et sans engagement.</p>
+
+          <div class="contact-points">
+            <div class="contact-point">
+              <div class="contact-point-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-point-label">Basé en France</p>
+                <p class="contact-point-value">Disponible partout (à distance)</p>
+              </div>
+            </div>
+            <div class="contact-point">
+              <div class="contact-point-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.1 10.02a16 16 0 0 0 5.88 5.88l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div>
+                <p class="contact-point-label">Réponse rapide</p>
+                <p class="contact-point-value">Sous 24 à 48h</p>
+              </div>
+            </div>
+            <div class="contact-point">
+              <div class="contact-point-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m22 7-9.4 6.5a1 1 0 0 1-1.2 0L2 7" stroke="currentColor" stroke-width="1.7"/></svg>
+              </div>
+              <div>
+                <p class="contact-point-label">Email</p>
+                <p class="contact-point-value"><a class="contact-link" href="mailto:contact@creasitepro.fr">contact@creasitepro.fr</a></p>
+              </div>
+            </div>
+          </div>
+
+          <p class="contact-note">Conseil : précisez votre secteur et le but de votre site pour une réponse plus précise.</p>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Votre nom <span class="req">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required placeholder="Jean Dupont" />
+                <p class="field-error" id="err-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="company">Entreprise</label>
+                <input type="text" id="company" name="company" autocomplete="organization" placeholder="Nom de votre entreprise" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required placeholder="vous@exemple.fr" />
+                <p class="field-error" id="err-email" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="06 00 00 00 00" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="need">Votre besoin</label>
+              <select id="need" name="need">
+                <option value="site-vitrine">Créer un site vitrine</option>
+                <option value="refonte">Refondre un site existant</option>
+                <option value="devis">Demander un devis</option>
+                <option value="autre">Autre demande</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Votre message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Parlez-moi de votre activité et de ce que vous attendez de votre site..."></textarea>
+              <p class="field-error" id="err-message" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Envoyer ma demande
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-legal">En envoyant ce formulaire, vous acceptez d'être recontacté au sujet de votre demande. Aucune donnée n'est partagée.</p>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a class="brand footer-brand" href="#accueil" aria-label="CréaSite Pro - Accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="10" fill="currentColor" class="brand-mark-bg"/>
+              <path d="M9 11.5L16 7L23 11.5V20.5L16 25L9 20.5V11.5Z" stroke="#F7F4EF" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M16 16V25M16 16L23 11.5M16 16L9 11.5" stroke="#F7F4EF" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">CréaSite <span class="brand-accent">Pro</span></span>
+        </a>
+        <p class="footer-tagline">Des sites web professionnels pour aider les entreprises à se développer.</p>
+      </div>
+
+      <div class="footer-nav-col">
+        <p class="footer-col-title">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#avantages">Avantages</a></li>
+          <li><a href="#methode">Méthode</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <p class="footer-col-title">Contact</p>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@creasitepro.fr">contact@creasitepro.fr</a></li>
+          <li><span class="footer-muted">France (à distance)</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="year"></span> CréaSite Pro. Tous droits réservés.</p>
+      <p class="footer-copy footer-made">Fait avec soin pour les entreprises.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
